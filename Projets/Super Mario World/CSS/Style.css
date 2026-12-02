@@ -1,0 +1,187 @@
+/* POLICES */
+
+@font-face {
+	font-family : "SMWFont";
+	src : url("../Fonts/SMW Text 2 NC.ttf");
+}
+
+@font-face {
+	font-family : "SMW256";
+	src : url("../Fonts/SuperMario256.ttf");
+}
+
+/* 🌞 Style clair */
+[data-theme="light"] {
+	--bg-image: url("../Images/SMW_Map_Background - Flouté.webp");
+	--bricks-color: url("../Images/Brick.png");
+	--text-color: #FFFFFF;
+}
+
+/* 🌚 Style sombre */
+[data-theme="dark"] {
+	--bg-image: url("../Images/SMW_DarkBG.webp");
+	--bricks-color: url("../Images/Brick_Underground.png");
+	--text-color: #FFFFFF;
+}
+
+/* CORPS */
+
+header {
+	padding:10px;
+	
+}
+
+body {
+	margin:0;
+	padding:0;
+	background-image: var(--bg-image);
+	color: var(--text-color);
+
+}
+
+/* TEXTES */
+
+p {
+	font-family : SMWFont;
+	color: var(--text-color);
+	font-size: 18px;
+}
+
+a {
+	font-family : SMWFont;
+}
+
+/* VIDEOS, IMAGES ETC ...*/
+
+iframe {
+	border-radius: 1em;
+}
+
+/* CLASSES */
+
+#menu{
+	/*background-color: #0000007F;*/
+	background-image: var(--bricks-color);
+}
+#bricks{
+	background-image: var(--bricks-color);
+}
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 10px;
+}
+
+.256Font {
+	font-family : SMW256;
+}
+
+.sans {
+	font-family : comic sans ms;
+}
+
+.Forest_BG {
+	/* Uniquement centrer le formulaire sur la page */
+	margin: 0 auto;
+	width: 700px;
+	background-image: url("../Images/Forest_BG.png");
+	color:rgb(255, 255, 255);
+	/* Encadré pour voir les limites du formulaire */
+	padding: 1em;
+	border: 1px solid #CCC;
+	border-radius: 1em;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+}
+.GhostHouse_BG {
+	/* Uniquement centrer le formulaire sur la page */
+	margin: 0 auto;
+	width: 700px;
+	background-image: url("../Images/Ghost_HouseBG.png");
+	color:rgb(255, 255, 255);
+	/* Encadré pour voir les limites du formulaire */
+	padding: 1em;
+	border: 1px solid #CCC;
+	border-radius: 1em;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+}
+
+.coordonnees{
+	background-color: rgb(37, 88, 71);
+}
+
+.center-content {
+    display: flex;
+    justify-content: center; /* Centre l'image horizontalement */
+    align-items: center; /* Centre l'image verticalement */
+    margin-top: 20px; /* Ajoute un espace en haut si nécessaire */
+}
+
+.left {
+	text-align: left;
+}
+
+.center {
+	text-align: center;
+}
+
+.img-center {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+}
+
+.special_img {
+	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+}
+
+.right {
+	text-align: right;
+}
+
+.red_link {
+	color : #FF0000;
+}
+
+.green_link {
+	color : #00D000;
+}
+
+.blue_link {
+	color : #00FFFF;
+}
+
+.yellow_link {
+	color : #FFFF00
+}
+
+
+/* AUTRES */
+
+form {
+	/* Uniquement centrer le formulaire sur la page */
+	margin: 0 auto;
+	width: 700px;
+	background-color: #00FF00;
+	color:rgb(255, 255, 255);
+	/* Encadré pour voir les limites du formulaire */
+	padding: 1em;
+	border: 1px solid #CCC;
+	border-radius: 1em;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+fieldset{
+	width:600px;
+	display: flex;
+	flex-direction: column;
+	padding:50px;
+	align-items: center;
+}
